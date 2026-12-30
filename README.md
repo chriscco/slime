@@ -196,4 +196,4 @@ breaks the user's machine.
 
 ## License
 
-Licensed under the [MIT License](LICENSE).
+Licensed under the [MIT + No Capture License (MITNC-1.1)](LICENSE).
